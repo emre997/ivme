@@ -1,0 +1,80 @@
+{
+ "name": "İvme",
+ "short_name": "İvme",
+ "description": "İvme",
+ "lang": "tr",
+ "start_url": "./#bugun",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0C0D0F",
+ "theme_color": "#0C0D0F",
+ "icons": [
+  {
+   "src": "ivme-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "ivme-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "ivme-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Bugün yapılacaklar",
+   "short_name": "Bugün",
+   "url": "./#bugun/isler",
+   "icons": [
+    {
+     "src": "ivme-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Piyasa ve hisse listesi",
+   "short_name": "Piyasa",
+   "url": "./#liste",
+   "icons": [
+    {
+     "src": "ivme-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Altın ve PPF",
+   "short_name": "Altın",
+   "url": "./#altin",
+   "icons": [
+    {
+     "src": "ivme-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "İşlem kaydet",
+   "short_name": "İşlem",
+   "url": "./#islem",
+   "icons": [
+    {
+     "src": "ivme-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
